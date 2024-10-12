@@ -6,12 +6,12 @@ pipeline {
     }
 
     stages {
-        stage('Checkout') {
-            steps {
-                echo 'Clonando el repositorio...'
-                git credentialsId: 'Jenkins_Token', url: 'https://github.com/sndrlzbth/reto_3.git'
-            }
-        }
+        // stage('Checkout') {
+        //     steps {
+        //         echo 'Clonando el repositorio...'
+        //         git credentialsId: 'Jenkins_Token', url: 'https://github.com/sndrlzbth/reto_3.git'
+        //     }
+        // }
 
         stage('Install Dependencies') {
             steps {
