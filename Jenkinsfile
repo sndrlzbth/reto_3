@@ -9,7 +9,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 echo 'Clonando el repositorio...'
-                git 'https://github.com/sndrlzbth/reto_3.git'
+                git credentialsId: 'Jenkins_Token', url: 'https://github.com/sndrlzbth/reto_3.git'
             }
         }
 
