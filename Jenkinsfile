@@ -11,9 +11,9 @@ pipeline{
         //     steps{echo 'Test'}
         // }
         stage('Deploy to s3'){
-            when {
-                branch 'master'
-            }
+            // when {
+            //     branch 'master'
+            // }
             steps{
                 withAWS(credentials: 'sandra-aws', region: 'us-east-1') {
                     sh 'aws s3 sync . s3://$BUCKET'
