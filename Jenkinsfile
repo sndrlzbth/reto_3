@@ -15,7 +15,7 @@ pipeline{
             //     branch 'master'
             // }
             steps{
-                withAWS(credentials: 'sandra-aws', region: 'us-east-1') {
+                withAWS(credentials: 'sandra', region: 'us-east-1') {
                     sh 'aws s3 sync . s3://$BUCKET '
                     sh 'aws s3 ls s3://$BUCKET '
                 }
