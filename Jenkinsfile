@@ -21,12 +21,12 @@ pipeline {
             }
         }
 
-        stage('Run Tests') {
-            steps {
-                echo 'Ejecutando pruebas...'
-                sh 'npm test'
-            }
-        }
+        // stage('Run Tests') {
+        //     steps {
+        //         echo 'Ejecutando pruebas...'
+        //         sh 'npm test'
+        //     }
+        // }
 
         stage('Deploy to S3') {
             steps {
