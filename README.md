@@ -109,3 +109,4 @@ For more details on each part of this fullstack application, check out these res
 ### How To Debug CORS Errors
 
 If you are running into CORS errors, see our guide on debugging them [within the Express Component's repo](https://github.com/serverless-components/express/blob/master/README.md#how-to-debug-cors-errors)
+PRUEBA
